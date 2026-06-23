@@ -1,0 +1,24 @@
+{
+  "name": "@aniket/api",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc -w",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@aniket/core": "workspace:*",
+    "@aniket/application": "workspace:*",
+    "@aniket/shared": "workspace:*",
+    "@aniket/config": "workspace:*",
+    "@aniket/infrastructure": "workspace:*",
+    "fastify": "^4.28.0",
+    "reflect-metadata": "^0.2.2",
+    "tsyringe": "^4.8.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}

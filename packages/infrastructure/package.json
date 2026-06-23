@@ -1,0 +1,22 @@
+{
+  "name": "@aniket/infrastructure",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc -w"
+  },
+  "dependencies": {
+    "@aniket/core": "workspace:*",
+    "@aniket/domain": "workspace:*",
+    "@aniket/config": "workspace:*",
+    "@aniket/shared": "workspace:*",
+    "reflect-metadata": "^0.2.2",
+    "tsyringe": "^4.8.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}

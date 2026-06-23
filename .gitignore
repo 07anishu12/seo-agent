@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+.env*
+!.env.example
+.turbo/
+.vscode/.suo
+.vscode/project.xcworkspace
+.vscode/xcuserdata
+*.log
+.DS_Store
